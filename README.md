@@ -14,6 +14,7 @@ A simulated operating system and terminal environment in Python featuring a Virt
        `:::::::`::::::':::''
           `:::::::::'  *    .
 
+
 ```
 
 ## ✨ Features
@@ -52,12 +53,14 @@ A simulated operating system and terminal environment in Python featuring a Virt
 git clone https://github.com/MoonzUw/nebulzos.git
 cd nebulzos
 
+
 ```
 
 ### 2. ▶️ Run `nebulzos.py`
 
 ```
 python nebulzos.py
+
 
 ```
 
@@ -71,6 +74,7 @@ Set `GEMINI_API_KEY` in your terminal session before starting `nebulzos.py`:
 export GEMINI_API_KEY="YOUR_API_KEY"
 python nebulzos.py
 
+
 ```
 
 * 🪟 **PowerShell (Windows)**:
@@ -79,6 +83,7 @@ python nebulzos.py
 $env:GEMINI_API_KEY="YOUR_API_KEY"
 python nebulzos.py
 
+
 ```
 
 * 💻 **CMD (Windows)**:
@@ -86,6 +91,7 @@ python nebulzos.py
 ```
 set GEMINI_API_KEY=YOUR_API_KEY
 python nebulzos.py
+
 
 ```
 
@@ -111,6 +117,14 @@ python nebulzos.py
 * 🧩 \[ \] Additional built-in apps under `apps`
 
 * ⌨️ \[ \] Richer command parsing and shell features
+
+## ☕ Support
+
+Enjoying **NebulzOS**? You can support the project on Ko-fi:
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/moonzuw)
+
+👉 [https://ko-fi.com/moonzuw](https://ko-fi.com/moonzuw)
 
 ## 📜 License
 
